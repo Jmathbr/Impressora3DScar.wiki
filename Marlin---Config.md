@@ -11,7 +11,8 @@
 * Pip
 1. Para o pip, sera necessario entrar no terminal do seu windowns, tecle Windowns e digite "cmd", apos aperte enter.
 2. Agora digite a seguinte linha de codigo `python install ensurepip`.
-3. Pronto, agora o pip vai ser baixado e instalado.
+3. Teste se o pip esta instalado, digite "pip" no cmd, caso nao encontre tente instalar novamente `python -m ensurepip`
+4. Pronto, agora o pip vai ser baixado e instalado.
 
 * [PlatFormIO](http://docs.platformio.org/en/latest/installation.html)
 1. Abra o terminal novamente.
