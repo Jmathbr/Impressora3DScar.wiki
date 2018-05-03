@@ -7,6 +7,7 @@
  1. OBs: Custumize python 2.7.14 -> add python.exe to path -> will be installed on local hard drive.
 
 * [Git](https://git-scm.com/downloads)
+1. Adjust yout path ... -> Use Git and optional Unix... 
 
 * Pip
 1. Para o pip, sera necessario entrar no terminal do seu windowns, tecle Windowns e digite "cmd", apos aperte enter.
