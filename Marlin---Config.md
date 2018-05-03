@@ -8,6 +8,7 @@
 
 * [Git](https://git-scm.com/downloads)
 1. Adjust yout path ... -> Use Git and optional Unix... 
+2. Configuring The Terminal.. -> Use Windowns' default Console...
 
 * Pip
 1. Para o pip, sera necessario entrar no terminal do seu windowns, tecle Windowns e digite "cmd", apos aperte enter.
